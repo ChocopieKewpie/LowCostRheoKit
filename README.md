@@ -1,6 +1,8 @@
 # LowCostRheoKit
 ---
 
+LCRK is an open-source, 3D-printed vane rheometer designed for measuring shear stress, torque response, and flow behaviour in non-Newtonian fluids such as clay slurries, cornstarch mixtures, sand–water suspensions, and debris-flow analogues. It is built around widely available components (Arduino, HX711, NEMA17, OLED display) and fully compatible with low-cost FDM printers such as the Bambu Lab A1 Mini. All hardware designs, firmware, calibration tools, and documentation are included in this repository.
+
 <p align="center">
   <img src="docs/LCRK.png" alt="LCRK Logo" width="350">
 </p>
